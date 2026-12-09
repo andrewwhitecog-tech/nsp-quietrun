@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nsp-quietrun"
+version = "1.1.0"
+description = "Zero-window-flash Windows subprocess & Python runner with CPU priority governance, UTF-8 enforcement, and safe failure receipts."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Andrew White Jr. / NorthStar Prime" }]
+keywords = ["windows", "subprocess", "create_no_window", "cli", "automation", "utf8"]
+
+[project.scripts]
+quietrun = "nsp_quietrun.cli:main"
